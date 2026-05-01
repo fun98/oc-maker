@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 182cd195a28310e479cddf7ff82822f8, type: 3}
+  m_Name: LootLockerConfig
+  m_EditorClassIdentifier: 
+  apiKey: prod_90d9b8ef577947e5b6f093c2560de3d7
+  token: cc6bd0c1c5c73f0b7403c54e95d47d0a154b0648
+  adminToken: 
+  refreshToken: 
+  domainKey: 
+  gameID: 0
+  game_version: 2.1
+  sdk_version: 
+  deviceID: 0ff2b3fe-1365-41b3-94af-11f19f82e0a2
+  url: https://api.lootlocker.io/v1
+  adminUrl: https://api.lootlocker.io/admin
+  playerUrl: https://api.lootlocker.io/player
+  userUrl: https://api.lootlocker.io/game
+  baseUrl: https://api.lootlocker.io
+  clientSideRequestTimeOut: 5
+  currentDebugLevel: 1
+  allowTokenRefresh: 1
